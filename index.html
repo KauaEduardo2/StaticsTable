@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplicativo Calcula Tabela de Frequências e Gráficos</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Aplicativo Calcula Tabela de Frequências e Gráficos</h1>
+        </header>
+
+        <main>
+            <section class="input-section">
+                <h2>Entrada de Dados</h2>
+                <div class="input-controls">
+                    <label for="dataInput">Digite os dados (separados por vírgula):</label>
+                    <textarea id="dataInput" placeholder="Exemplo: 23, 23, 25, 25, 26, 29, 34, 34, 48, 100"></textarea>
+                    <button id="processBtn">Processar Dados</button>
+                    <button id="clearBtn">Limpar</button>
+                </div>
+            </section>
+
+            <section class="results-section">
+                <div class="tables-container">
+                    <div class="table-section">
+                        <h3>Tabela de Entrada</h3>
+                        <div id="inputTable" class="table-container"></div>
+                    </div>
+
+                    <div class="table-section">
+                        <h3>Distribuição de Frequência</h3>
+                        <div id="frequencyTable" class="table-container"></div>
+                    </div>
+
+                    <div class="table-section">
+                        <h3>Classes de Distribuição (Sturges)</h3>
+                        <div id="classTable" class="table-container"></div>
+                    </div>
+                </div>
+
+                <div class="charts-container">
+                    <div class="chart-section">
+                        <h3>Gráfico de Frequência Absoluta</h3>
+                        <canvas id="absoluteChart"></canvas>
+                    </div>
+                    <div class="chart-section">
+                        <h3>Gráfico de Frequência Relativa</h3>
+                        <canvas id="relativeChart"></canvas>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
